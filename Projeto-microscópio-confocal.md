@@ -1,0 +1,1 @@
+Este projeto tem como principal objetivo criar uma forma do usuário colocar as informações desejadas para utilizar o microscópio confocal.
